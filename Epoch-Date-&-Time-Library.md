@@ -1,7 +1,6 @@
-# Epoch-Time
-A unified time library for LabVIEW
+Unified Date & Time library for LabVIEW
 
-## Epoch Date & Time
+### Epoch Date & Time
 
 This library provides support for UTC, Unix and GPS Epochs, enabling the conversion of timestamps into the proper frame of reference.
 It supports leap seconds to accurately convert from UTC (coordinatad universal time) to GPS (global positioning system) to TAI (international atomic time).
@@ -12,27 +11,11 @@ It is completed with an extensible interface for Date-String formatters and come
 
 ![Main Palette](https://user-images.githubusercontent.com/11728548/104111178-10d2c380-52ad-11eb-97ee-ade918c80ea0.png "Main Palette")
 
-## Epochs
+### Epochs
 
-- UTC epoch starts on 1904-01-01
-- Local System is referenced to UTC with a time offset (from -14:00 to +12:00)
-- Unix epoch starts on 1970-01-01
-- GPS epoch starts on 1980-01-06
 
-## Popular methods
 
-- Compare Timestamps (within resolution)
-- isLeapYear
-- Get Local UTC Offset
-- UTC Offset to Seconds
-- ISO8601 Formatting
-- RFC5322 Formatting
-### Epoch Class Methods
-- GetEpochTime
-- toTimestamp
-- toDateTimeString
-
-## ISO8601 Formats
+### ISO8601 Formatting
 
 Many different formats recognized by the ISO8601 standard are supported.
 
