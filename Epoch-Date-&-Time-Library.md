@@ -26,17 +26,17 @@ https://github.com/LabVIEW-Open-Source/Epoch-Time/wiki/GPS-&-UNIX-Time
 https://github.com/LabVIEW-Open-Source/Epoch-Time/wiki/ISO8601-Format
 
 
-## RFC3339 Formatting
+### RFC3339 Formatting
 
 https://github.com/LabVIEW-Open-Source/Epoch-Time/wiki/RFC3339-Format
 
 
-## RFC5322 Formatting (aka. Email Date-Time String)
+### RFC5322 Formatting (aka. Email Date-Time String)
 
 https://github.com/LabVIEW-Open-Source/Epoch-Time/wiki/RFC5332-Format
 
 
-## Compare Timestamps
+### Compare Timestamps
 
 Because of the high resolution of the LabVIEW Timestamps, and the limited resolution of date-time strings, validation of equality needs to be performed with a certain precision.
 A practical method has been added to the palette to compare with a pre-defined resolution. The node defaults to 1 second, but can be set to any fractional of multiple of 1, and units available span from nanoseconds to weeks.
