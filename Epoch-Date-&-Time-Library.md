@@ -1,6 +1,6 @@
 Unified Date & Time library for LabVIEW
 
-### Epoch Date & Time
+### Palettes
 
 This library provides support for UTC, Unix and GPS Epochs, enabling the conversion of timestamps into the proper frame of reference.
 It supports leap seconds to accurately convert from UTC (coordinatad universal time) to GPS (global positioning system) to TAI (international atomic time).
@@ -10,6 +10,10 @@ It is completed with an extensible interface for Date-String formatters and come
 - RFC5322 is the standard for email headers format, which includes a Date-Time string. This library covers only the date-time string part of the standard.
 
 ![Main Palette](https://user-images.githubusercontent.com/11728548/104111178-10d2c380-52ad-11eb-97ee-ade918c80ea0.png "Main Palette")
+
+
+![Epoch Palette](https://user-images.githubusercontent.com/11728548/104111283-36ac9800-52ae-11eb-82cb-68ee7883d228.png "Epoch Class Palette")
+
 
 ### Epochs
 
